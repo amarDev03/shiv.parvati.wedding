@@ -1,5 +1,5 @@
 // ===============================
-// Loader
+//          Loader
 // ===============================
 
 window.addEventListener("load", function () {
@@ -10,7 +10,7 @@ window.addEventListener("load", function () {
 });
 
 // ===============================
-// Mobile Menu
+//          Mobile Menu
 // ===============================
 
 const menu = document.querySelector(".menu");
@@ -20,7 +20,7 @@ menu.addEventListener("click", () => {
 });
 
 // ===============================
-// Countdown Timer
+//          Countdown Timer
 // ===============================
 
 const weddingDate = new Date("August 12, 2026 02:00:00").getTime();
@@ -28,12 +28,10 @@ const timer = setInterval(() => {
     const now = new Date().getTime();
     const distance = weddingDate - now;
     const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((distance % (1000 * 60 * 60 * 24))
-        / (1000 * 60 * 60));
-    const minutes = Math.floor((distance % (1000 * 60 * 60))
-        / (1000 * 60));
-    const seconds = Math.floor((distance % (1000 * 60))
-        / 1000);
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
     document.getElementById("days").innerHTML = days;
     document.getElementById("hours").innerHTML = hours;
     document.getElementById("minutes").innerHTML = minutes;
@@ -46,7 +44,7 @@ const timer = setInterval(() => {
 }, 1000);
 
 // ===============================
-// Floating Hearts Animation
+//    Floating Hearts Animation
 // ===============================
 
 function createHeart() {
@@ -63,7 +61,7 @@ function createHeart() {
 setInterval(createHeart, 500);
 
 // ===============================
-// Scroll Animation
+//      Scroll Animation
 // ===============================
 
 const sections = document.querySelectorAll("section");
@@ -77,7 +75,7 @@ window.addEventListener("scroll", () => {
 });
 
 // ===============================
-// Music Button
+//      Music Button
 // ===============================
 
 const audio = document.getElementById("bgMusic");
@@ -95,19 +93,20 @@ if (musicBtn && audio) {
 }
 
 // =========================
-// Lightbox
+//          Lightbox
 // =========================
 
 function openImage(src){
 document.getElementById("lightbox").style.display="flex";
 document.getElementById("lightbox-img").src=src;
 }
+
 function closeImage(){
 document.getElementById("lightbox").style.display="none";
 }
 
 // =========================
-// Flower Rain
+//      Flower Rain
 // =========================
 
 function createFlower(){
@@ -125,7 +124,7 @@ flower.remove();
 setInterval(createFlower,800);
 
 // ===============================
-// Scroll Progress
+//         Scroll Progress
 // ===============================
 
 window.addEventListener("scroll",()=>{
@@ -138,7 +137,7 @@ alert("❤️ Thank You!\n\nYour RSVP has been received.\nWe can't wait to celeb
 }
 
 // ===============================
-// Welcome Popup
+//          Welcome Popup
 // ===============================
 
 function closePopup(){
@@ -160,7 +159,7 @@ behavior:"smooth"
 }
 
 // ============================
-// Fireworks Effect
+//      Fireworks Effect
 // ============================
 
 function celebrateWedding(){
@@ -178,7 +177,7 @@ function celebrateWedding(){
 }
 
 // ===============================
-// Dark Mode
+//      Dark Mode
 // ===============================
 
 const dark=document.getElementById("darkBtn");
@@ -187,7 +186,7 @@ document.body.classList.toggle("dark");
 }
 
 // ===============================
-// Slider images
+//          Slider images
 // ===============================
 
 const images=[
@@ -208,7 +207,7 @@ document.getElementById("sliderImage").src=images[index];
 },2000);
 
 // ===============================
-// Invite Card
+//          Invite Card
 // ===============================
 
 const invite=document.querySelector(".invite-card");
